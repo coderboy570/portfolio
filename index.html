@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amit Bhowmik | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow-x: hidden;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glowText 3s infinite alternate;
+    }
+
+    @keyframes glowText {
+      from { text-shadow: 0 0 10px #0072ff; }
+      to { text-shadow: 0 0 25px #00c6ff; }
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-top: 10px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px;
+      width: 90%;
+      max-width: 700px;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #00eaff;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      color: #e0e0e0;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 12px;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(45deg, #0072ff, #00c6ff);
+      padding: 14px 30px;
+      border-radius: 50px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      box-shadow: 0 0 12px rgba(0, 198, 255, 0.4);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .links a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(0, 198, 255, 0.8);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #ccc;
+      letter-spacing: 0.5px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    /* Floating background circles for creative effect */
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,198,255,0.3), transparent 70%);
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .circle:nth-child(1) {
+      width: 150px;
+      height: 150px;
+      top: 10%;
+      left: 5%;
+      animation-delay: 0s;
+    }
+
+    .circle:nth-child(2) {
+      width: 200px;
+      height: 200px;
+      bottom: 10%;
+      right: 10%;
+      animation-delay: 3s;
+    }
+
+    .circle:nth-child(3) {
+      width: 100px;
+      height: 100px;
+      top: 70%;
+      left: 40%;
+      animation-delay: 6s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); opacity: 0.7; }
+      50% { transform: translateY(-20px); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="circle"></div>
+  <div class="circle"></div>
+  <div class="circle"></div>
+
+  <header>
+    <h1>Amit Bhowmik</h1>
+    <p>Creative Enthusiast | Designer  | Artist</p>
+  </header>
+
+  <div class="card">
+    <h2>Welcome to My Creative Space 🎨</h2>
+    <p>
+      I’m a passionate creator exploring the art of expression through media, design, and storytelling.
+      This portfolio is a glimpse of my journey — crafted with creativity, vision, and purpose.
+    </p>
+
+    <div class="links">
+      <a href="https://docs.google.com/document/d/1eXSHFlO5DeufQwbZAHW4tJ_GBf826ThmPd5Nbskd3OA/edit?usp=sharing" target="_blank">View Portfolio</a>
+      <a href="https://drive.google.com/file/d/1s1gKX9zFvxk5rbv4Pht9PQry88AEne0g/view?usp=drive_link" target="_blank">View Resume / Document</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Amit Bhowmik • Designed with 💙 and Creativity
+  </footer>
+</body>
+</html>
